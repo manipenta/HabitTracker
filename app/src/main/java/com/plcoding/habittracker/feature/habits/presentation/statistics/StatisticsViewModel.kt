@@ -22,9 +22,6 @@ class StatisticsViewModel(
     private val _state = MutableStateFlow(StatisticsState())
     val state = _state.asStateFlow()
 
-    private val _dummy = MutableStateFlow("Dummy")
-    val dummy = _dummy.asStateFlow()
-
     init {
         viewModelScope.launch {
             val now = ZonedDateTime.now()
